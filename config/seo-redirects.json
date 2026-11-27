@@ -1,0 +1,14 @@
+{
+  "/about": "/know-us",
+  "/about-us": "/know-us",
+  "/company": "/know-us",
+  "/services": "/what-we-offer",
+  "/our-services": "/what-we-offer",
+  "/portfolio": "/view-our-work",
+  "/case-studies": "/view-our-work",
+  "/contact": "/contact-us",
+  "/reach-us": "/contact-us",
+  "/web-design": "/what-we-offer/web-development",
+  "/web-development": "/what-we-offer/web-development",
+  "/mobile-apps": "/what-we-offer/mobile-development"
+}

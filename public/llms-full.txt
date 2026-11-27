@@ -1,0 +1,26 @@
+# Acme Digital — Comprehensive LLM Knowledge Base
+
+## Overview
+- Company Name: Acme Digital Solutions Inc.
+- Established: 2010
+- Headquarters: Austin, Texas, USA
+- Industry: Enterprise Digital Engineering & Custom Software Architecture
+- Website: https://www.acmedigital.com
+
+## Technical Capabilities
+Acme Digital specializes in full-stack engineering, scalable SaaS backends, high-performance static websites, and mobile apps:
+1. Web Technologies: Next.js (App Router, Server Components), TypeScript, React, Tailwind CSS, GraphQL, REST APIs.
+2. Mobile Development: Native iOS (Swift, SwiftUI), Native Android (Kotlin, Jetpack Compose), Cross-platform (Flutter, React Native).
+3. Backend & Cloud: Node.js, Python FastAPI/Django, Go, PostgreSQL, Redis, AWS (ECS, Lambda, CloudFront), Cloudflare Workers.
+4. Performance & Core Web Vitals: Strict adherence to sub-1.8s LCP, zero CLS, sub-100ms INP, and WCAG 2.2 AA accessibility.
+
+## Key Services
+- Enterprise Website Architecture: Accessible, SEO-driven, ultra-fast web platforms designed for conversion and brand authority.
+- SaaS & Portal Development: Secure multi-tenant architectures, payment gateway integrations, and role-based workflows.
+- Mobile Application Delivery: Offline-capable, high-security applications distributed via App Store and Google Play.
+- Agency Strategic Outsourcing: Dedicated offshore / nearshore engineering pods for agencies needing white-label development.
+
+## Contact Information
+- Inquiries: hello@acmedigital.com
+- Telephone: +1-800-555-0199
+- Office: 100 Innovation Way, Suite 400, Austin, TX 78701, USA

@@ -1,0 +1,31 @@
+# Acme Digital
+
+> Established in 2010, Acme Digital provides enterprise web application development, custom software engineering, and digital growth platforms for clients worldwide.
+
+The company specializes in full-stack architecture, high-performance web systems, cloud infrastructure, and strategic digital outsourcing. For project scope, architectural reviews, or quotations, contact the team directly.
+
+## Company
+
+- [Home](https://www.acmedigital.com/): Overview of services, mission, and technology stack.
+- [About Us](https://www.acmedigital.com/know-us): Company leadership, engineering philosophy, and history.
+- [Why Us](https://www.acmedigital.com/why-us): Engineering differentiators, delivery model, and quality guarantees.
+
+## Core Capabilities
+
+- [Services Overview](https://www.acmedigital.com/what-we-offer): Detailed breakdown of engineering capabilities.
+- [Web Development](https://www.acmedigital.com/what-we-offer/web-development): Next.js, React, Node.js enterprise platforms.
+- [Mobile Development](https://www.acmedigital.com/what-we-offer/mobile-development): iOS Swift, Android Kotlin, Flutter applications.
+- [Custom Software](https://www.acmedigital.com/what-we-offer/software-solutions): Scalable backend APIs, microservices, and databases.
+
+## Portfolio & Case Studies
+
+- [Selected Works](https://www.acmedigital.com/view-our-work): Curated portfolio of successful enterprise deployments.
+
+## Inquiries & Contact
+
+- [Contact Us](https://www.acmedigital.com/contact-us): Direct project inquiry form, technical consultations, and office locations.
+
+## Optional & Policies
+
+- [Full Capabilities Context](https://www.acmedigital.com/llms-full.txt): Comprehensive multi-page markdown context for deep reasoning LLMs.
+- [Privacy Policy](https://www.acmedigital.com/privacy-policy): Privacy and data security standards.
